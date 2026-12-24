@@ -1,0 +1,42 @@
+{
+  "name": "@millkivey/zentiba-icons",
+  "version": "1.0.0",
+  "description": "14,263 SVG icons from four open source sets, and an MCP server that finds them in plain Russian or English and puts them into your project.",
+  "type": "module",
+  "bin": {
+    "zentiba-icons": "src/cli.js"
+  },
+  "files": [
+    "src",
+    "data",
+    "README.ru.md",
+    "LICENSE-ICONS.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test",
+    "words": "node scripts/check-words.mjs",
+    "icons": "node scripts/build-icons.mjs",
+    "catalog": "node scripts/build-catalog.mjs"
+  },
+  "keywords": ["icons", "svg", "svg-icons", "mcp", "mcp-server", "react", "css", "solar", "pixel-icons", "stickers", "russian"],
+  "author": "millkivey (https://github.com/millkivey)",
+  "license": "(MIT AND CC-BY-4.0 AND ISC AND OFL-1.1)",
+  "repository": { "type": "git", "url": "git+https://github.com/millkivey/zentiba-icons.git" },
+  "homepage": "https://github.com/millkivey/zentiba-icons#readme",
+  "bugs": "https://github.com/millkivey/zentiba-icons/issues",
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
+    "@resvg/resvg-wasm": "^2.6.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@fontsource/inter": "^5.3.2",
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@resvg/resvg-js": "^2.6.2",
+    "svgo": "^4.1.0"
+  }
+}

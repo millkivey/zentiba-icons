@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.ttf binary
+*.br binary
+icons/** linguist-generated
+catalog/** linguist-generated
+data/** linguist-generated
