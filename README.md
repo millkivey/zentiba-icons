@@ -12,7 +12,7 @@
 
 <p align="center"><picture><source media="(max-width: 700px)" srcset="catalog/img/sets-phone.svg"><img src="catalog/img/sets.svg" width="774" alt="The same things drawn in four sets: Solar in seven styles, Vadivam, Pixelarticons in three styles and coloured stickers"></picture></p>
 
-Four open sets are gathered here: [Solar](https://www.figma.com/community/file/1166831539721848736) by 480 Design, [Vadivam](https://github.com/praveenjuge/vadivam) by Praveen Juge, [Pixelarticons](https://github.com/halfmage/pixelarticons) by Gerrit Halfmann and [withicons](https://github.com/withevergrow/withicons) by Evergrow. They drew the icons, we only put them together and in order. Every icon is a separate `svg` file, 24 by 24, with nothing but the drawing inside. It takes the colour of the text around it, only the stickers keep their own.
+Four open sets are gathered here: [Solar](https://www.figma.com/community/file/1166831539721848736) by 480 Design, [Vadivam](https://github.com/praveenjuge/vadivam) by Praveen Juge, [Pixelarticons](https://github.com/halfmage/pixelarticons) by Gerrit Halfmann and [withicons](https://github.com/withevergrow/withicons) by Evergrow. They drew the icons, we only put them in order and made the search. Every icon is a separate `svg` file, 24 by 24, with nothing but the drawing inside. It takes the colour of the text around it, only the stickers keep their own.
 
 ## Take one by hand
 
@@ -96,9 +96,3 @@ Icons: based on Solar by 480 Design (https://www.figma.com/community/file/116683
 ```
 
 The other three need no line on the page, their licence stays next to the files. Company logos belong to the companies.
-
-The files come from [icons-d2](https://github.com/godwin159/icons-d2), where the four sets had been brought to one format. The full texts are in [LICENSE-ICONS.md](LICENSE-ICONS.md).
-
-## Licence
-
-The code is [MIT](LICENSE).

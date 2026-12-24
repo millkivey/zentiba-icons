@@ -12,7 +12,7 @@
 
 <p align="center"><picture><source media="(max-width: 700px)" srcset="catalog/img/sets-phone.svg"><img src="catalog/img/sets.svg" width="774" alt="Одни и те же предметы в четырёх наборах: Solar в семи стилях, Vadivam, Pixelarticons в трёх стилях и цветные наклейки"></picture></p>
 
-Здесь собраны четыре открытых набора: [Solar](https://www.figma.com/community/file/1166831539721848736) от 480 Design, [Vadivam](https://github.com/praveenjuge/vadivam) от Praveen Juge, [Pixelarticons](https://github.com/halfmage/pixelarticons) от Gerrit Halfmann и [withicons](https://github.com/withevergrow/withicons) от Evergrow. Рисовали их авторы, мы только собрали всё вместе и навели порядок. Каждая иконка лежит отдельным файлом `svg` 24 на 24, и в нём нет ничего, кроме рисунка. Цвет она берёт у текста рядом, свои цвета есть только у наклеек.
+Здесь собраны четыре открытых набора: [Solar](https://www.figma.com/community/file/1166831539721848736) от 480 Design, [Vadivam](https://github.com/praveenjuge/vadivam) от Praveen Juge, [Pixelarticons](https://github.com/halfmage/pixelarticons) от Gerrit Halfmann и [withicons](https://github.com/withevergrow/withicons) от Evergrow. Рисовали их авторы, мы только навели порядок и сделали поиск. Каждая иконка лежит отдельным файлом `svg` 24 на 24, и в нём нет ничего, кроме рисунка. Цвет она берёт у текста рядом, свои цвета есть только у наклеек.
 
 ## Взять вручную
 
@@ -96,9 +96,3 @@ Icons: based on Solar by 480 Design (https://www.figma.com/community/file/116683
 ```
 
 Остальным трём строка на странице не нужна, их лицензия лежит рядом с файлами. Логотипы компаний принадлежат самим компаниям.
-
-Файлы взяты из [icons-d2](https://github.com/godwin159/icons-d2), там все четыре набора привели к одному виду. Полные тексты лицензий лежат в [LICENSE-ICONS.md](LICENSE-ICONS.md).
-
-## Лицензия
-
-Код под [MIT](LICENSE).
