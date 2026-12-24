@@ -2,46 +2,46 @@
 
 [Back](../README.md) · [Назад](../README.ru.md)
 
-Open a section to see every icon in it with its name. The file has the same name.<br>
-Открой раздел, там все его иконки с именами. Файл называется так же.
+Open a section, all its icons are there with their names. Under every picture there is a list, a name in it opens the file.<br>
+Открой раздел, там все его иконки с именами. Под каждой картинкой есть список, имя в нём открывает файл.
 
-| | |
-| --- | --- |
-| [Buttons and interface](interface.md)<br>Кнопки и интерфейс · 776 | [<picture><source media="(max-width: 700px)" srcset="img/interface-phone.svg"><img src="img/interface.svg" alt="Buttons and interface"></picture>](interface.md) |
-| [Arrows](arrows.md)<br>Стрелки · 352 | [<picture><source media="(max-width: 700px)" srcset="img/arrows-phone.svg"><img src="img/arrows.svg" alt="Arrows"></picture>](arrows.md) |
-| [Layout](layout.md)<br>Сетка и раскладка · 222 | [<picture><source media="(max-width: 700px)" srcset="img/layout-phone.svg"><img src="img/layout.svg" alt="Layout"></picture>](layout.md) |
-| [Text and letters](text.md)<br>Текст и буквы · 279 | [<picture><source media="(max-width: 700px)" srcset="img/text-phone.svg"><img src="img/text.svg" alt="Text and letters"></picture>](text.md) |
-| [Files and folders](files.md)<br>Файлы и папки · 332 | [<picture><source media="(max-width: 700px)" srcset="img/files-phone.svg"><img src="img/files.svg" alt="Files and folders"></picture>](files.md) |
-| [Messages and calls](messages.md)<br>Сообщения и звонки · 190 | [<picture><source media="(max-width: 700px)" srcset="img/messages-phone.svg"><img src="img/messages.svg" alt="Messages and calls"></picture>](messages.md) |
-| [Music and video](media.md)<br>Музыка и видео · 281 | [<picture><source media="(max-width: 700px)" srcset="img/media-phone.svg"><img src="img/media.svg" alt="Music and video"></picture>](media.md) |
-| [Photo and camera](photo.md)<br>Фото и камера · 80 | [<picture><source media="(max-width: 700px)" srcset="img/photo-phone.svg"><img src="img/photo.svg" alt="Photo and camera"></picture>](photo.md) |
-| [Devices and connection](devices.md)<br>Техника и связь · 298 | [<picture><source media="(max-width: 700px)" srcset="img/devices-phone.svg"><img src="img/devices.svg" alt="Devices and connection"></picture>](devices.md) |
-| [Code and servers](code.md)<br>Код и серверы · 187 | [<picture><source media="(max-width: 700px)" srcset="img/code-phone.svg"><img src="img/code.svg" alt="Code and servers"></picture>](code.md) |
-| [Design and drawing](design.md)<br>Дизайн и рисование · 107 | [<picture><source media="(max-width: 700px)" srcset="img/design-phone.svg"><img src="img/design.svg" alt="Design and drawing"></picture>](design.md) |
-| [Charts and analytics](charts.md)<br>Графики и аналитика · 89 | [<picture><source media="(max-width: 700px)" srcset="img/charts-phone.svg"><img src="img/charts.svg" alt="Charts and analytics"></picture>](charts.md) |
-| [People and accounts](people.md)<br>Люди и профили · 193 | [<picture><source media="(max-width: 700px)" srcset="img/people-phone.svg"><img src="img/people.svg" alt="People and accounts"></picture>](people.md) |
-| [Faces and emotions](faces.md)<br>Лица и эмоции · 50 | [<picture><source media="(max-width: 700px)" srcset="img/faces-phone.svg"><img src="img/faces.svg" alt="Faces and emotions"></picture>](faces.md) |
-| [Money](money.md)<br>Деньги · 117 | [<picture><source media="(max-width: 700px)" srcset="img/money-phone.svg"><img src="img/money.svg" alt="Money"></picture>](money.md) |
-| [Shopping and delivery](shopping.md)<br>Покупки и доставка · 104 | [<picture><source media="(max-width: 700px)" srcset="img/shopping-phone.svg"><img src="img/shopping.svg" alt="Shopping and delivery"></picture>](shopping.md) |
-| [Work and awards](work.md)<br>Работа и награды · 75 | [<picture><source media="(max-width: 700px)" srcset="img/work-phone.svg"><img src="img/work.svg" alt="Work and awards"></picture>](work.md) |
-| [Education and science](education.md)<br>Учёба и наука · 87 | [<picture><source media="(max-width: 700px)" srcset="img/education-phone.svg"><img src="img/education.svg" alt="Education and science"></picture>](education.md) |
-| [Security](security.md)<br>Безопасность · 85 | [<picture><source media="(max-width: 700px)" srcset="img/security-phone.svg"><img src="img/security.svg" alt="Security"></picture>](security.md) |
-| [Time and calendar](time.md)<br>Время и календарь · 109 | [<picture><source media="(max-width: 700px)" srcset="img/time-phone.svg"><img src="img/time.svg" alt="Time and calendar"></picture>](time.md) |
-| [Maps and places](maps.md)<br>Карты и места · 125 | [<picture><source media="(max-width: 700px)" srcset="img/maps-phone.svg"><img src="img/maps.svg" alt="Maps and places"></picture>](maps.md) |
-| [Transport](transport.md)<br>Транспорт · 81 | [<picture><source media="(max-width: 700px)" srcset="img/transport-phone.svg"><img src="img/transport.svg" alt="Transport"></picture>](transport.md) |
-| [Buildings](buildings.md)<br>Здания · 68 | [<picture><source media="(max-width: 700px)" srcset="img/buildings-phone.svg"><img src="img/buildings.svg" alt="Buildings"></picture>](buildings.md) |
-| [Home and furniture](home.md)<br>Дом и мебель · 93 | [<picture><source media="(max-width: 700px)" srcset="img/home-phone.svg"><img src="img/home.svg" alt="Home and furniture"></picture>](home.md) |
-| [Clothes and things](clothes.md)<br>Одежда и вещи · 52 | [<picture><source media="(max-width: 700px)" srcset="img/clothes-phone.svg"><img src="img/clothes.svg" alt="Clothes and things"></picture>](clothes.md) |
-| [Food and drinks](food.md)<br>Еда и напитки · 150 | [<picture><source media="(max-width: 700px)" srcset="img/food-phone.svg"><img src="img/food.svg" alt="Food and drinks"></picture>](food.md) |
-| [Health](health.md)<br>Здоровье · 80 | [<picture><source media="(max-width: 700px)" srcset="img/health-phone.svg"><img src="img/health.svg" alt="Health"></picture>](health.md) |
-| [Sports](sports.md)<br>Спорт · 59 | [<picture><source media="(max-width: 700px)" srcset="img/sports-phone.svg"><img src="img/sports.svg" alt="Sports"></picture>](sports.md) |
-| [Games](games.md)<br>Игры · 49 | [<picture><source media="(max-width: 700px)" srcset="img/games-phone.svg"><img src="img/games.svg" alt="Games"></picture>](games.md) |
-| [Nature and animals](nature.md)<br>Природа и животные · 97 | [<picture><source media="(max-width: 700px)" srcset="img/nature-phone.svg"><img src="img/nature.svg" alt="Nature and animals"></picture>](nature.md) |
-| [Weather and space](weather.md)<br>Погода и космос · 113 | [<picture><source media="(max-width: 700px)" srcset="img/weather-phone.svg"><img src="img/weather.svg" alt="Weather and space"></picture>](weather.md) |
-| [Holidays](holidays.md)<br>Праздники · 46 | [<picture><source media="(max-width: 700px)" srcset="img/holidays-phone.svg"><img src="img/holidays.svg" alt="Holidays"></picture>](holidays.md) |
-| [Tools](tools.md)<br>Инструменты · 31 | [<picture><source media="(max-width: 700px)" srcset="img/tools-phone.svg"><img src="img/tools.svg" alt="Tools"></picture>](tools.md) |
-| [Shapes and symbols](shapes.md)<br>Фигуры и знаки · 83 | [<picture><source media="(max-width: 700px)" srcset="img/shapes-phone.svg"><img src="img/shapes.svg" alt="Shapes and symbols"></picture>](shapes.md) |
-| [Brand logos](brands.md)<br>Логотипы · 33 | [<picture><source media="(max-width: 700px)" srcset="img/brands-phone.svg"><img src="img/brands.svg" alt="Brand logos"></picture>](brands.md) |
+<table>
+<tbody><tr><td><a href="interface.md">Buttons and interface</a><br>Кнопки и интерфейс · 776</td><td><a href="interface.md"><picture><source media="(max-width: 700px)" srcset="img/interface-phone.svg"><img src="img/interface.svg" alt="Buttons and interface"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="arrows.md">Arrows</a><br>Стрелки · 352</td><td><a href="arrows.md"><picture><source media="(max-width: 700px)" srcset="img/arrows-phone.svg"><img src="img/arrows.svg" alt="Arrows"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="layout.md">Layout</a><br>Сетка и раскладка · 222</td><td><a href="layout.md"><picture><source media="(max-width: 700px)" srcset="img/layout-phone.svg"><img src="img/layout.svg" alt="Layout"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="text.md">Text and letters</a><br>Текст и буквы · 279</td><td><a href="text.md"><picture><source media="(max-width: 700px)" srcset="img/text-phone.svg"><img src="img/text.svg" alt="Text and letters"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="files.md">Files and folders</a><br>Файлы и папки · 332</td><td><a href="files.md"><picture><source media="(max-width: 700px)" srcset="img/files-phone.svg"><img src="img/files.svg" alt="Files and folders"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="messages.md">Messages and calls</a><br>Сообщения и звонки · 190</td><td><a href="messages.md"><picture><source media="(max-width: 700px)" srcset="img/messages-phone.svg"><img src="img/messages.svg" alt="Messages and calls"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="media.md">Music and video</a><br>Музыка и видео · 281</td><td><a href="media.md"><picture><source media="(max-width: 700px)" srcset="img/media-phone.svg"><img src="img/media.svg" alt="Music and video"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="photo.md">Photo and camera</a><br>Фото и камера · 80</td><td><a href="photo.md"><picture><source media="(max-width: 700px)" srcset="img/photo-phone.svg"><img src="img/photo.svg" alt="Photo and camera"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="devices.md">Devices and connection</a><br>Техника и связь · 298</td><td><a href="devices.md"><picture><source media="(max-width: 700px)" srcset="img/devices-phone.svg"><img src="img/devices.svg" alt="Devices and connection"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="code.md">Code and servers</a><br>Код и серверы · 187</td><td><a href="code.md"><picture><source media="(max-width: 700px)" srcset="img/code-phone.svg"><img src="img/code.svg" alt="Code and servers"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="design.md">Design and drawing</a><br>Дизайн и рисование · 107</td><td><a href="design.md"><picture><source media="(max-width: 700px)" srcset="img/design-phone.svg"><img src="img/design.svg" alt="Design and drawing"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="charts.md">Charts and analytics</a><br>Графики и аналитика · 89</td><td><a href="charts.md"><picture><source media="(max-width: 700px)" srcset="img/charts-phone.svg"><img src="img/charts.svg" alt="Charts and analytics"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="people.md">People and accounts</a><br>Люди и профили · 193</td><td><a href="people.md"><picture><source media="(max-width: 700px)" srcset="img/people-phone.svg"><img src="img/people.svg" alt="People and accounts"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="faces.md">Faces and emotions</a><br>Лица и эмоции · 50</td><td><a href="faces.md"><picture><source media="(max-width: 700px)" srcset="img/faces-phone.svg"><img src="img/faces.svg" alt="Faces and emotions"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="money.md">Money</a><br>Деньги · 117</td><td><a href="money.md"><picture><source media="(max-width: 700px)" srcset="img/money-phone.svg"><img src="img/money.svg" alt="Money"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="shopping.md">Shopping and delivery</a><br>Покупки и доставка · 104</td><td><a href="shopping.md"><picture><source media="(max-width: 700px)" srcset="img/shopping-phone.svg"><img src="img/shopping.svg" alt="Shopping and delivery"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="work.md">Work and awards</a><br>Работа и награды · 75</td><td><a href="work.md"><picture><source media="(max-width: 700px)" srcset="img/work-phone.svg"><img src="img/work.svg" alt="Work and awards"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="education.md">Education and science</a><br>Учёба и наука · 87</td><td><a href="education.md"><picture><source media="(max-width: 700px)" srcset="img/education-phone.svg"><img src="img/education.svg" alt="Education and science"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="security.md">Security</a><br>Безопасность · 85</td><td><a href="security.md"><picture><source media="(max-width: 700px)" srcset="img/security-phone.svg"><img src="img/security.svg" alt="Security"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="time.md">Time and calendar</a><br>Время и календарь · 109</td><td><a href="time.md"><picture><source media="(max-width: 700px)" srcset="img/time-phone.svg"><img src="img/time.svg" alt="Time and calendar"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="maps.md">Maps and places</a><br>Карты и места · 125</td><td><a href="maps.md"><picture><source media="(max-width: 700px)" srcset="img/maps-phone.svg"><img src="img/maps.svg" alt="Maps and places"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="transport.md">Transport</a><br>Транспорт · 81</td><td><a href="transport.md"><picture><source media="(max-width: 700px)" srcset="img/transport-phone.svg"><img src="img/transport.svg" alt="Transport"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="buildings.md">Buildings</a><br>Здания · 68</td><td><a href="buildings.md"><picture><source media="(max-width: 700px)" srcset="img/buildings-phone.svg"><img src="img/buildings.svg" alt="Buildings"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="home.md">Home and furniture</a><br>Дом и мебель · 93</td><td><a href="home.md"><picture><source media="(max-width: 700px)" srcset="img/home-phone.svg"><img src="img/home.svg" alt="Home and furniture"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="clothes.md">Clothes and things</a><br>Одежда и вещи · 52</td><td><a href="clothes.md"><picture><source media="(max-width: 700px)" srcset="img/clothes-phone.svg"><img src="img/clothes.svg" alt="Clothes and things"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="food.md">Food and drinks</a><br>Еда и напитки · 150</td><td><a href="food.md"><picture><source media="(max-width: 700px)" srcset="img/food-phone.svg"><img src="img/food.svg" alt="Food and drinks"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="health.md">Health</a><br>Здоровье · 80</td><td><a href="health.md"><picture><source media="(max-width: 700px)" srcset="img/health-phone.svg"><img src="img/health.svg" alt="Health"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="sports.md">Sports</a><br>Спорт · 59</td><td><a href="sports.md"><picture><source media="(max-width: 700px)" srcset="img/sports-phone.svg"><img src="img/sports.svg" alt="Sports"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="games.md">Games</a><br>Игры · 49</td><td><a href="games.md"><picture><source media="(max-width: 700px)" srcset="img/games-phone.svg"><img src="img/games.svg" alt="Games"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="nature.md">Nature and animals</a><br>Природа и животные · 97</td><td><a href="nature.md"><picture><source media="(max-width: 700px)" srcset="img/nature-phone.svg"><img src="img/nature.svg" alt="Nature and animals"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="weather.md">Weather and space</a><br>Погода и космос · 113</td><td><a href="weather.md"><picture><source media="(max-width: 700px)" srcset="img/weather-phone.svg"><img src="img/weather.svg" alt="Weather and space"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="holidays.md">Holidays</a><br>Праздники · 46</td><td><a href="holidays.md"><picture><source media="(max-width: 700px)" srcset="img/holidays-phone.svg"><img src="img/holidays.svg" alt="Holidays"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="tools.md">Tools</a><br>Инструменты · 31</td><td><a href="tools.md"><picture><source media="(max-width: 700px)" srcset="img/tools-phone.svg"><img src="img/tools.svg" alt="Tools"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="shapes.md">Shapes and symbols</a><br>Фигуры и знаки · 83</td><td><a href="shapes.md"><picture><source media="(max-width: 700px)" srcset="img/shapes-phone.svg"><img src="img/shapes.svg" alt="Shapes and symbols"></picture></a></td></tr></tbody>
+<tbody><tr><td><a href="brands.md">Brand logos</a><br>Логотипы · 33</td><td><a href="brands.md"><picture><source media="(max-width: 700px)" srcset="img/brands-phone.svg"><img src="img/brands.svg" alt="Brand logos"></picture></a></td></tr></tbody>
+</table>
 
 5,173 drawings, many of them in several styles, 14,263 files in all.<br>
 Рисунков 5 173, многие в нескольких стилях, всего файлов 14 263.

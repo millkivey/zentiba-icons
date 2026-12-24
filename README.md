@@ -16,7 +16,7 @@ Four open sets are gathered here: [Solar](https://www.figma.com/community/file/1
 
 ## Take one by hand
 
-Open [the catalogue](catalog/README.md), choose a section and look at the name under the icon. The file is in the folder of its set and style:
+Open [the catalogue](catalog/README.md), choose a section and find the icon you like. Under every picture there is a list with the same names, a name in it opens the file. The address is always the set, the style and the name:
 
 ```text
 icons/solar/bold/heart.svg

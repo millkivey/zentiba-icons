@@ -122,22 +122,25 @@ for (const [id, { ru, en }] of CATEGORIES) {
     if (!own.length) continue
     const count = style => own.filter(s => s.styles.includes(style)).length
     const links = styles.filter(count).map(style => `[${style}](../icons/${set}/${style})${count(style) < own.length ? ` (${count(style)})` : ''}`)
-    parts.push(`## ${title}`, `Files · Файлы: ${links.join(', ')}`, draw(`${id}-${set}`, `${title}: ${en}`, sheet, [own, 8], [own, 3]))
+    parts.push(`## ${title}`, `Folders · Папки: ${links.join(', ')}`, draw(`${id}-${set}`, `${title}: ${en}`, sheet, [own, 8], [own, 3]),
+      // GitHub shows only the first thousand files of a folder, so every file gets a link of its own.
+      `<details><summary>Open a file by its name · Открыть файл по имени</summary><br>\n\n${own.map(s => `[${s.name}](../icons/${set}/${s.styles[0]}/${s.name}.svg)`).join(', ')}\n\n</details>`)
   }
   write(`${id}.md`, parts.join('\n\n') + '\n')
   const shown = typical(list, 11)
-  rows.push(`| [${en}](${id}.md)<br>${ru}\u00a0·\u00a0${list.length} | [${draw(id, en, strip, [shown, 52], [shown.slice(0, 4), 38])}](${id}.md) |`)
+  // A tbody for every row: GitHub paints every second row of a tbody grey, and the pictures would stand out on it.
+  rows.push(`<tbody><tr><td><a href="${id}.md">${en}</a><br>${ru}\u00a0·\u00a0${list.length}</td><td><a href="${id}.md">${draw(id, en, strip, [shown, 52], [shown.slice(0, 4), 38])}</a></td></tr></tbody>`)
 }
 write('README.md', `# All the icons · Все иконки
 
 [Back](../README.md) · [Назад](../README.ru.md)
 
-Open a section to see every icon in it with its name. The file has the same name.<br>
-Открой раздел, там все его иконки с именами. Файл называется так же.
+Open a section, all its icons are there with their names. Under every picture there is a list, a name in it opens the file.<br>
+Открой раздел, там все его иконки с именами. Под каждой картинкой есть список, имя в нём открывает файл.
 
-| | |
-| --- | --- |
+<table>
 ${rows.join('\n')}
+</table>
 
 ${shapes.length.toLocaleString('en')} drawings, many of them in several styles, ${ICONS.toLocaleString('en')} files in all.<br>
 Рисунков ${shapes.length.toLocaleString('ru')}, многие в нескольких стилях, всего файлов ${ICONS.toLocaleString('ru')}.
