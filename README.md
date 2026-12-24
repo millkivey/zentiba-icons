@@ -50,7 +50,7 @@ The easiest way is to let the editor add it. Send it this:
 
 ```text
 Add an MCP server called icons. This command starts it:
-npx -y https://github.com/millkivey/zentiba-icons/releases/latest/download/zentiba-icons.tgz
+npx -y https://github.com/millkivey/zentiba-icons/releases/download/v1.0.1/zentiba-icons.tgz
 ```
 
 Or write it into the settings yourself. In Cursor the file is `~/.cursor/mcp.json`, many others read `.mcp.json` in the folder of the project:
@@ -60,7 +60,7 @@ Or write it into the settings yourself. In Cursor the file is `~/.cursor/mcp.jso
   "mcpServers": {
     "icons": {
       "command": "npx",
-      "args": ["-y", "https://github.com/millkivey/zentiba-icons/releases/latest/download/zentiba-icons.tgz"]
+      "args": ["-y", "https://github.com/millkivey/zentiba-icons/releases/download/v1.0.1/zentiba-icons.tgz"]
     }
   }
 }

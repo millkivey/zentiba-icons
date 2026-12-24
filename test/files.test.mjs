@@ -23,3 +23,12 @@ test('every set in icons/ has its licence next to it', () => {
     assert.ok(text.includes(author) && text.includes(credit ?? notice), set)
   }
 })
+
+test('both README files install the version from package.json', () => {
+  // npx compares only the address: a link without a number would keep people on their first version for good.
+  const { version } = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'))
+  for (const file of ['README.md', 'README.ru.md']) {
+    const links = readFileSync(new URL(`../${file}`, import.meta.url), 'utf8').match(/releases\/\S*?zentiba-icons\.tgz/g)
+    assert.deepEqual([...new Set(links)], [`releases/download/v${version}/zentiba-icons.tgz`], file)
+  }
+})

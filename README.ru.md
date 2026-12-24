@@ -50,7 +50,7 @@ svg [data-layer="2"] { color: #2f7cf6; opacity: 1 }
 
 ```text
 Добавь MCP-сервер icons. Он запускается этой командой:
-npx -y https://github.com/millkivey/zentiba-icons/releases/latest/download/zentiba-icons.tgz
+npx -y https://github.com/millkivey/zentiba-icons/releases/download/v1.0.1/zentiba-icons.tgz
 ```
 
 Или впиши его в настройки сам. У Cursor это файл `~/.cursor/mcp.json`, многие другие читают `.mcp.json` в папке проекта:
@@ -60,7 +60,7 @@ npx -y https://github.com/millkivey/zentiba-icons/releases/latest/download/zenti
   "mcpServers": {
     "icons": {
       "command": "npx",
-      "args": ["-y", "https://github.com/millkivey/zentiba-icons/releases/latest/download/zentiba-icons.tgz"]
+      "args": ["-y", "https://github.com/millkivey/zentiba-icons/releases/download/v1.0.1/zentiba-icons.tgz"]
     }
   }
 }
